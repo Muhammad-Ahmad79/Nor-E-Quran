@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "yLDhWsrKhmGnIpsxjLFqM"
+uri = "file://artifacts/nor-e-islam/assets/images/icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "mLYHvQ8aIJPyd1qyQxWzg"
+uri = "file://artifacts/nor-e-islam/assets/images/splash.png"
+type = "image"
+title = "generated_image"
